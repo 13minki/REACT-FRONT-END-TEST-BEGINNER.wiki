@@ -7,3 +7,5 @@ Feature
 2. ลบ task ได้
 3. เมื่อกดปุ่ม done ชื่อของ task จะต้องถูกขีดออกตามตัวอย่างและเปลี่ยนปุ่มจาก done เป็น undone
 4. ทำการ duplicate taskได้
+
+![giff](https://media.giphy.com/media/efeBMuEsyYLeXqXnEr/giphy.gif)
